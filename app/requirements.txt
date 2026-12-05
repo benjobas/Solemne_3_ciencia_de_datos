@@ -1,0 +1,7 @@
+# Dependencias mínimas del dashboard (Streamlit Community Cloud usa este archivo por estar junto a app.py)
+streamlit>=1.50
+pandas>=2.2
+numpy>=1.26
+scikit-learn==1.9.1  # misma versión con que se entrenó modelo.joblib
+plotly>=5.20
+joblib>=1.3
